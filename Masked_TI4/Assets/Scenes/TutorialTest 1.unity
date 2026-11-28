@@ -27006,6 +27006,63 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &795454497
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 795454499}
+  - component: {fileID: 795454498}
+  m_Layer: 0
+  m_Name: TimeTravelManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &795454498
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 795454497}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 820baec1963bbf04da59a14f5a093668, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TimeTravelManager
+  futureEnvironment: {fileID: 0}
+  superFutureEnvironment: {fileID: 0}
+  globalVolume: {fileID: 0}
+  futureVolumeProfile: {fileID: 0}
+  superFutureVolumeProfile: {fileID: 0}
+  transitionDuration: 0.25
+  futureSkybox: {fileID: 0}
+  superFutureSkybox: {fileID: 0}
+  futureDirectionalLight: {fileID: 0}
+  superFutureDirectionalLight: {fileID: 0}
+  startingPeriod: 0
+  useLeftMouseClick: 1
+  swapCooldown: 0.15
+--- !u!4 &795454499
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 795454497}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!43 &797421280
 Mesh:
   m_ObjectHideFlags: 0
@@ -87131,6 +87188,7 @@ SceneRoots:
   - {fileID: 169360039}
   - {fileID: 622471198}
   - {fileID: 1736263758}
+  - {fileID: 795454499}
   - {fileID: 1452612205}
   - {fileID: 2098820880}
   - {fileID: 1865958875}
