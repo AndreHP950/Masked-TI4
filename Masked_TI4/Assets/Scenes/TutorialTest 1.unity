@@ -50129,6 +50129,7 @@ MonoBehaviour:
   _uiDocument: {fileID: 146429272}
   _victoryUxml: {fileID: 9197481963319205126, guid: f255ae2caa88d7d3998ff90683d6f6d1, type: 3}
   _creditsUxml: {fileID: 9197481963319205126, guid: 638331c753696774792605933bfb6da8, type: 3}
+  _endingImage: {fileID: 2800000, guid: 5855d282dd57c753dbf240189a4c4ae9, type: 3}
   _mainMenuSceneName: MainMenuScene
   _fadeDuration: 1.5
 --- !u!65 &1404421679
@@ -77285,8 +77286,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6414e8d53635407498c29b3a399cbce3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TrocarTempo
-  passado: {fileID: 0}
-  futuro: {fileID: 0}
 --- !u!4 &2092335494
 Transform:
   m_ObjectHideFlags: 0
