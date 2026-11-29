@@ -18,6 +18,7 @@ public class GameOverController : MonoBehaviour
         instance = this;
         _uiDocument = GetComponent<UIDocument>();
         if (_uiDocument != null) _uiDocument.enabled = false;
+
     }
 
     public void TriggerGameOver()
@@ -25,6 +26,7 @@ public class GameOverController : MonoBehaviour
         if (_isGameOver || _gameOverUxml == null || _uiDocument == null) return;
 
         _isGameOver = true;
+
         Time.timeScale = 0f;
 
         UnityEngine.Cursor.lockState = CursorLockMode.None;
@@ -36,10 +38,12 @@ public class GameOverController : MonoBehaviour
         var root = _uiDocument.rootVisualElement;
         root.Q<Button>("btn-checkpoint").clicked += OnCheckpointClicked;
         root.Q<Button>("btn-main-menu").clicked += OnMainMenuClicked;
+       
     }
 
     private void OnCheckpointClicked()
     {
+        DissolveController.instance.ResetDissolve();
         if (PlayerRespawn.instance != null)
         {
             PlayerRespawn.instance.Respawn();

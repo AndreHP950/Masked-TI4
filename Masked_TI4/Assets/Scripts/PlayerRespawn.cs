@@ -58,8 +58,10 @@ public class PlayerRespawn : MonoBehaviour
 
     public void RespawnPlayer()
     {
+        DissolveController.instance.Dissolve();        
         GameOverController.instance.TriggerGameOver();
 
+        
     }
 
 
