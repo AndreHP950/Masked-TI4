@@ -11217,6 +11217,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection
       objectReference: {fileID: 0}
+    - target: {fileID: 5127086026946144442, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 25ac0b4a8febde046bd0876cab53868b, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -38572,6 +38576,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection
       objectReference: {fileID: 0}
+    - target: {fileID: 5127086026946144442, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 25ac0b4a8febde046bd0876cab53868b, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -49481,6 +49489,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 5127086026946144442, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 25ac0b4a8febde046bd0876cab53868b, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -73063,6 +73075,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 5127086026946144442, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 25ac0b4a8febde046bd0876cab53868b, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -74893,6 +74909,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 5127086026946144442, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 25ac0b4a8febde046bd0876cab53868b, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -79012,6 +79032,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 5127086026946144442, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 25ac0b4a8febde046bd0876cab53868b, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
