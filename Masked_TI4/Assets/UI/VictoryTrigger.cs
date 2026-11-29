@@ -9,6 +9,7 @@ public class VictoryTrigger : MonoBehaviour
     [SerializeField] private UIDocument _uiDocument;
     [SerializeField] private VisualTreeAsset _victoryUxml;
     [SerializeField] private VisualTreeAsset _creditsUxml;
+    [SerializeField] private Texture2D _endingImage;
     [SerializeField] private string _mainMenuSceneName = "MainMenuScene";
     [SerializeField] private float _fadeDuration = 1.5f;
 
@@ -39,28 +40,52 @@ public class VictoryTrigger : MonoBehaviour
         UnityEngine.Cursor.visible = true;
 
         _uiDocument.enabled = true;
-        _uiDocument.visualTreeAsset = _victoryUxml;
+        SetupVictoryUI();
 
         var root = _uiDocument.rootVisualElement;
         var container = root.Q<VisualElement>("screen-container");
+        var art = root.Q<VisualElement>("ending-art");
+
+        float elapsed = 0f;
+        while (elapsed < _fadeDuration)
+        {
+            elapsed += Time.unscaledDeltaTime;
+            float t = elapsed / _fadeDuration;
+
+            if (container != null)
+                container.style.opacity = Mathf.Lerp(0f, 1f, t);
+
+            if (art != null)
+            {
+                float s = Mathf.Lerp(1.04f, 1.0f, t);
+                art.style.scale = new Scale(new Vector2(s, s));
+            }
+
+            yield return null;
+        }
+
+        if (container != null) container.style.opacity = 1f;
+        if (art != null) art.style.scale = new Scale(Vector2.one);
+
+        Time.timeScale = 0f;
+    }
+
+    private void SetupVictoryUI()
+    {
+        _uiDocument.visualTreeAsset = _victoryUxml;
+        var root = _uiDocument.rootVisualElement;
+
+        var art = root.Q<VisualElement>("ending-art");
+        if (art != null && _endingImage != null)
+        {
+            art.style.backgroundImage = new StyleBackground(_endingImage);
+        }
 
         var btnCredits = root.Q<Button>("btn-credits");
         var btnMainMenu = root.Q<Button>("btn-main-menu");
 
         if (btnCredits != null) btnCredits.clicked += OpenCredits;
         if (btnMainMenu != null) btnMainMenu.clicked += LoadMainMenu;
-
-        float elapsed = 0f;
-        while (elapsed < _fadeDuration)
-        {
-            elapsed += Time.unscaledDeltaTime;
-            if (container != null)
-                container.style.opacity = Mathf.Lerp(0f, 1f, elapsed / _fadeDuration);
-            yield return null;
-        }
-
-        if (container != null) container.style.opacity = 1f;
-        Time.timeScale = 0f;
     }
 
     private void OpenCredits()
@@ -71,17 +96,7 @@ public class VictoryTrigger : MonoBehaviour
         var backBtn = _uiDocument.rootVisualElement.Q<Button>("btn-back");
         if (backBtn != null)
         {
-            backBtn.clicked += () =>
-            {
-                _uiDocument.visualTreeAsset = _victoryUxml;
-                var root = _uiDocument.rootVisualElement;
-
-                var btnCredits = root.Q<Button>("btn-credits");
-                var btnMainMenu = root.Q<Button>("btn-main-menu");
-
-                if (btnCredits != null) btnCredits.clicked += OpenCredits;
-                if (btnMainMenu != null) btnMainMenu.clicked += LoadMainMenu;
-            };
+            backBtn.clicked += SetupVictoryUI;
         }
     }
 
