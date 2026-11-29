@@ -93,7 +93,7 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 112000000, guid: 6c8df5fdafeb5364db0961a68de512f3, type: 2}
+  m_LightingDataAsset: {fileID: 112000000, guid: baee5eb0f1801a24c80bbe2da0e97b63, type: 2}
   m_LightingSettings: {fileID: 4890085278179872738, guid: 14071d88f2ae7f54a8855b6b74826be5, type: 2}
 --- !u!196 &4
 NavMeshSettings:
@@ -29425,9 +29425,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 65237267a4ca8d84f884df29c5a6e67f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TemporaryDisableTrigger
+  objectToActivate: {fileID: 0}
   animator: {fileID: 813525844}
   activationDelay: 5
-  ativar: {fileID: 0}
 --- !u!65 &813525843
 BoxCollider:
   m_ObjectHideFlags: 0
