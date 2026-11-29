@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class PlayerRespawn : MonoBehaviour
@@ -5,7 +6,7 @@ public class PlayerRespawn : MonoBehaviour
     [SerializeField] private float limiteY = -10f;
     [SerializeField] private Transform pontoRespawn;
     public static PlayerRespawn instance;
-
+    private bool gameover = false;
 
     private void Start()
     {
@@ -17,6 +18,11 @@ public class PlayerRespawn : MonoBehaviour
         if (transform.position.y <= limiteY)
         {
             Morrer();
+        }
+        if (gameover && !DissolveController.instance.FoiDisolvido())
+        {
+            GameOverController.instance.TriggerGameOver();
+            gameover = false;
         }
     }
 
@@ -58,10 +64,8 @@ public class PlayerRespawn : MonoBehaviour
 
     public void RespawnPlayer()
     {
-        DissolveController.instance.Dissolve();        
-        GameOverController.instance.TriggerGameOver();
-
-        
+        DissolveController.instance.Dissolve();
+        gameover = true;
     }
 
 
