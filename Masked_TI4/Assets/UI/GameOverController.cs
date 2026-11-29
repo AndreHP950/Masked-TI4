@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UIElements;
 
+
 public class GameOverController : MonoBehaviour
 {
     public static GameOverController instance;
@@ -47,6 +48,8 @@ public class GameOverController : MonoBehaviour
         _uiDocument.enabled = false;
         Time.timeScale = 1f;
         _isGameOver = false;
+        UnityEngine.Cursor.lockState = CursorLockMode.Locked;
+        UnityEngine.Cursor.visible = false;
     }
 
     private void OnMainMenuClicked()

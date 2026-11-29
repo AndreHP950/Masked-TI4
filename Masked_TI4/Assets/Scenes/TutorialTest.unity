@@ -93,7 +93,7 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 112000000, guid: 8044a7094c2389c43aeebdb3c5876372, type: 2}
+  m_LightingDataAsset: {fileID: 112000000, guid: 07b826ae0948ea540a3d1f828b174158, type: 2}
   m_LightingSettings: {fileID: 4890085278179872738, guid: 14071d88f2ae7f54a8855b6b74826be5, type: 2}
 --- !u!196 &4
 NavMeshSettings:
@@ -17432,7 +17432,6 @@ MonoBehaviour:
   Player: {fileID: 0}
   data: {fileID: 11400000, guid: f288ae1f4751b564a96ac7587541f7a2, type: 2}
   Correr: {fileID: -876546973899608171, guid: 70bd3679f52c0a84e9d2f8330d4ff0bb, type: 3}
-  timeControl: {fileID: 0}
 --- !u!4 &596048552
 Transform:
   m_ObjectHideFlags: 0
