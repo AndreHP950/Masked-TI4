@@ -326,8 +326,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6414e8d53635407498c29b3a399cbce3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TrocarTempo
-  passado: {fileID: 412742089}
-  futuro: {fileID: 1602795892}
 --- !u!4 &46180537
 Transform:
   m_ObjectHideFlags: 0
@@ -117686,6 +117684,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: 4886051496952963237, guid: f009e194d6624fc46b2933388efd31e8, type: 3}
+      propertyPath: exitWallTime
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4902740918012805274, guid: f009e194d6624fc46b2933388efd31e8, type: 3}
       propertyPath: m_Layer
       value: 7
@@ -117934,6 +117936,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 530448550}
+    - target: {fileID: 7392321256887219899, guid: f009e194d6624fc46b2933388efd31e8, type: 3}
+      propertyPath: m_ActionEvents.Array.data[20].m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7392321256887219899, guid: f009e194d6624fc46b2933388efd31e8, type: 3}
+      propertyPath: m_ActionEvents.Array.data[21].m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7484272799354502087, guid: f009e194d6624fc46b2933388efd31e8, type: 3}
       propertyPath: m_Layer
       value: 7

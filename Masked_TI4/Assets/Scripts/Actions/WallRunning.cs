@@ -16,7 +16,7 @@ public class WallRunning : MonoBehaviour
 
     [Header("Wall Running")]
     public float wallRunSpeed = 12f;
-    public float wallClimbSpeed = 5f;
+
     public float maxWallRunTime = 0f;
     public float wallSkin = 0.1f;
     public float stickStrength = 25f;
@@ -58,7 +58,6 @@ public class WallRunning : MonoBehaviour
 
     private Vector3 externalVelocity;
 
-    private bool upwardsRunning, downwardsRunning;
     private float horizontalInput;
     private int pendingSide;
     private float pendingSideTimer;
@@ -112,18 +111,6 @@ public class WallRunning : MonoBehaviour
         }
 
         horizontalInput = input.x;
-    }
-
-    public void WallRunUp(InputAction.CallbackContext ctx)
-    {
-        if (ctx.performed) upwardsRunning = true;
-        else if (ctx.canceled) upwardsRunning = false;
-    }
-
-    public void WallRunDown(InputAction.CallbackContext ctx)
-    {
-        if (ctx.performed) downwardsRunning = true;
-        else if (ctx.canceled) downwardsRunning = false;
     }
 
     public void Jump(InputAction.CallbackContext ctx)
@@ -239,8 +226,6 @@ public class WallRunning : MonoBehaviour
         runDir = wallForward;
 
         Vector3 velocity = runDir * currentRunSpeed;
-
-        velocity.y = upwardsRunning ? wallClimbSpeed : downwardsRunning ? -wallClimbSpeed : 0f;
 
         Vector3 displacement = velocity * dt;
 
@@ -396,7 +381,7 @@ public class WallRunning : MonoBehaviour
     {
 
         // aqui é pra ser o que cuida das animações pra quando ele muda de lado e tals
-       
+
         Animator anim = AnimationController.instance.anim;
         bool onWall = state != WallState.None;
 
