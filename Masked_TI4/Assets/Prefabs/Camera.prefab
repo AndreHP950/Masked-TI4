@@ -529,7 +529,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineDeoccluder
   CollideAgainst:
     serializedVersion: 2
-    m_Bits: 127
+    m_Bits: 383
   IgnoreTag: Player
   TransparentLayers:
     serializedVersion: 2
@@ -539,12 +539,12 @@ MonoBehaviour:
     Enabled: 1
     DistanceLimit: 0
     MinimumOcclusionTime: 0
-    CameraRadius: 0.4
+    CameraRadius: 0.03
     UseFollowTarget:
       Enabled: 0
       YOffset: 0
     Strategy: 0
-    MaximumEffort: 4
+    MaximumEffort: 6
     SmoothingTime: 0
     Damping: 0.4
     DampingWhenOccluded: 0.2
