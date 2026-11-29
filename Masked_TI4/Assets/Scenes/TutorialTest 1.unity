@@ -141120,6 +141120,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Camera
       objectReference: {fileID: 0}
+    - target: {fileID: 5983377851997582611, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6267295965763521096, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
       propertyPath: m_LocalPosition.x
       value: 64.37026
@@ -141147,18 +141151,6 @@ PrefabInstance:
     - target: {fileID: 6267295965763521096, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
       propertyPath: m_LocalRotation.z
       value: 0.0000000034019356
-      objectReference: {fileID: 0}
-    - target: {fileID: 6708783584201260252, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
-      propertyPath: CollideAgainst.m_Bits
-      value: 383
-      objectReference: {fileID: 0}
-    - target: {fileID: 6708783584201260252, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
-      propertyPath: AvoidObstacles.CameraRadius
-      value: 0.03
-      objectReference: {fileID: 0}
-    - target: {fileID: 6708783584201260252, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
-      propertyPath: AvoidObstacles.MaximumEffort
-      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6960681085549827708, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
       propertyPath: Target.TrackingTarget
