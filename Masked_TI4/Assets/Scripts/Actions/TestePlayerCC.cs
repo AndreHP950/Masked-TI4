@@ -15,7 +15,7 @@ public class TestePlayerCC : MonoBehaviour
     public float rotationSpeed = 10f;
 
     private float currentSpeed;
-    private bool sprinting;
+    private bool sprinting = true;
 
     [Header("Jump")]
     public float jumpforce = 8f;
@@ -237,10 +237,10 @@ public class TestePlayerCC : MonoBehaviour
     public void Sprint(InputAction.CallbackContext context)
     {
         if (context.started)
-            sprinting = true;
+            sprinting = false;
 
         if (context.canceled)
-            sprinting = false;
+            sprinting = true;
     }
 
     // =========================================
