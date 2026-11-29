@@ -2,9 +2,15 @@
 using UnityEngine;
 using System.Collections;
 
-public class TriggerAnimator : MonoBehaviour
+public class TriggerController : MonoBehaviour
 {
+    [Header("GameObject")]
+    public GameObject objectToActivate;
+
+    [Header("Animator")]
     public Animator animator;
+
+    [Header("Tempo")]
     public float activationDelay = 5f;
 
     private Coroutine timer;
@@ -19,7 +25,8 @@ public class TriggerAnimator : MonoBehaviour
                 timer = null;
             }
 
-            animator.SetBool("Apertou", true);
+            objectToActivate.SetActive(false);
+            animator.SetBool("Apertando", true);
         }
     }
 
@@ -27,16 +34,21 @@ public class TriggerAnimator : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            timer = StartCoroutine(ActivateAnimator());
+            animator.SetBool("Apertando", false);
+            if (timer != null)
+                StopCoroutine(timer);
+
+            timer = StartCoroutine(ActivateObjects());
         }
     }
 
-    IEnumerator ActivateAnimator()
+    IEnumerator ActivateObjects()
     {
         yield return new WaitForSeconds(activationDelay);
 
+        objectToActivate.SetActive(true);
         animator.enabled = true;
+
         timer = null;
     }
 }
-
