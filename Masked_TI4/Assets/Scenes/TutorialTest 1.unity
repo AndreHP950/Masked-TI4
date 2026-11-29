@@ -97552,6 +97552,7 @@ GameObject:
   - component: {fileID: 1613833777705797207}
   - component: {fileID: 6095330129182628794}
   - component: {fileID: 4691321547820418559}
+  - component: {fileID: 6095330129182628795}
   m_Layer: 0
   m_Name: GlassDoor (2)
   m_TagString: Untagged
@@ -158688,6 +158689,27 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1281737995167023374}
   m_Mesh: {fileID: 421127588755369401, guid: fdd7685759208f94caf391b714952083, type: 3}
+--- !u!65 &6095330129182628795
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1281737995167023374}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.014299179, y: 1.0916672, z: 1.798503}
+  m_Center: {x: -0.0001381114, y: -0.000015258795, z: 0.00021177529}
 --- !u!4 &6099376167421975576
 Transform:
   m_ObjectHideFlags: 0
