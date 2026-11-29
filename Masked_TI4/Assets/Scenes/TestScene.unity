@@ -49449,7 +49449,6 @@ MonoBehaviour:
   Player: {fileID: 0}
   data: {fileID: 0}
   Correr: {fileID: 0}
-  timeControl: {fileID: 0}
 --- !u!4 &811851084
 Transform:
   m_ObjectHideFlags: 0
