@@ -141102,19 +141102,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2275890862835171620, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.9934635
+      value: 0.9934636
       objectReference: {fileID: 0}
     - target: {fileID: 2275890862835171620, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.11414999
+      value: 0.11414998
       objectReference: {fileID: 0}
     - target: {fileID: 2275890862835171620, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 5.6261235e-11
+      value: -0.000000029607524
       objectReference: {fileID: 0}
     - target: {fileID: 2275890862835171620, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -8.485715e-12
+      value: 0.0000000034019347
       objectReference: {fileID: 0}
     - target: {fileID: 2829852801937442633, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
       propertyPath: m_Name
@@ -141142,11 +141142,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6267295965763521096, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 5.6025882e-11
+      value: -0.000000029607525
       objectReference: {fileID: 0}
     - target: {fileID: 6267295965763521096, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -6.437432e-12
+      value: 0.0000000034019356
+      objectReference: {fileID: 0}
+    - target: {fileID: 6708783584201260252, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
+      propertyPath: CollideAgainst.m_Bits
+      value: 383
+      objectReference: {fileID: 0}
+    - target: {fileID: 6708783584201260252, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
+      propertyPath: AvoidObstacles.CameraRadius
+      value: 0.03
+      objectReference: {fileID: 0}
+    - target: {fileID: 6708783584201260252, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
+      propertyPath: AvoidObstacles.MaximumEffort
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6960681085549827708, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
       propertyPath: Target.TrackingTarget
@@ -141154,9 +141166,11 @@ PrefabInstance:
       objectReference: {fileID: 894309621}
     - target: {fileID: 7468745193605801098, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
       propertyPath: field of view
-      value: 48.144825
+      value: 56
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 7700182242337485290, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
+    - {fileID: 3150687233549385143, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
