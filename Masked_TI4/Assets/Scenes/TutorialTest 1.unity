@@ -93,7 +93,7 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 112000000, guid: 2d94f683c1de6014fb690c0d81b9b832, type: 2}
+  m_LightingDataAsset: {fileID: 112000000, guid: 6c8df5fdafeb5364db0961a68de512f3, type: 2}
   m_LightingSettings: {fileID: 4890085278179872738, guid: 14071d88f2ae7f54a8855b6b74826be5, type: 2}
 --- !u!196 &4
 NavMeshSettings:
@@ -47164,7 +47164,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8331639442588447863, guid: 0e1b901d0e6d01c45b04cd5b349efa99, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 356.79
+      value: 355.47
       objectReference: {fileID: 0}
     - target: {fileID: 8331639442588447863, guid: 0e1b901d0e6d01c45b04cd5b349efa99, type: 3}
       propertyPath: m_LocalPosition.y
@@ -47172,7 +47172,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8331639442588447863, guid: 0e1b901d0e6d01c45b04cd5b349efa99, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 312.03
+      value: 313.13
       objectReference: {fileID: 0}
     - target: {fileID: 8331639442588447863, guid: 0e1b901d0e6d01c45b04cd5b349efa99, type: 3}
       propertyPath: m_LocalRotation.w
@@ -47208,11 +47208,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8730100157546738668, guid: 0e1b901d0e6d01c45b04cd5b349efa99, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.73
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8730100157546738668, guid: 0e1b901d0e6d01c45b04cd5b349efa99, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.01
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
