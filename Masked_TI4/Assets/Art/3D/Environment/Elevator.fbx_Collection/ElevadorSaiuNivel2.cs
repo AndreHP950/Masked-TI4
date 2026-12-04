@@ -16,5 +16,6 @@ public class ElevadorSaiuNivel2 : MonoBehaviour
             gasniveltut.enabled = false;
             gasnivelatual.enabled = true;
         }
+        
     }
 }

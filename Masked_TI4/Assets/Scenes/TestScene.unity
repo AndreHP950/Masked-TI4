@@ -326,6 +326,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6414e8d53635407498c29b3a399cbce3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TrocarTempo
+  passado: {fileID: 0}
+  futuro: {fileID: 0}
 --- !u!4 &46180537
 Transform:
   m_ObjectHideFlags: 0
@@ -49640,7 +49642,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GameController
   Player: {fileID: 0}
   data: {fileID: 0}
-  Correr: {fileID: 0}
 --- !u!4 &811851084
 Transform:
   m_ObjectHideFlags: 0

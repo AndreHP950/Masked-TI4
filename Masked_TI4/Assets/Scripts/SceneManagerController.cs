@@ -28,12 +28,12 @@ public class SceneManagerController : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.Alpha1))
         {
-            LoadSceneByIndex(1);
+            //LoadSceneByIndex(1);
         }
 
         if (Input.GetKeyDown(KeyCode.Alpha2))
         {
-            LoadSceneByIndex(2);
+            //LoadSceneByIndex(2);
         }
     }
 
