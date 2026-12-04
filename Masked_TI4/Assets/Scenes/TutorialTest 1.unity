@@ -16958,6 +16958,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ElevadorSaiuNivel2
   checkpoint: {fileID: 1080722860}
   animator: {fileID: 71806562582711854}
+  gasniveltut: {fileID: 1359922394882667207}
+  gasnivelatual: {fileID: 1941162599}
 --- !u!65 &376896858
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -25569,7 +25571,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GameController
   Player: {fileID: 0}
   data: {fileID: 11400000, guid: f288ae1f4751b564a96ac7587541f7a2, type: 2}
-  Correr: {fileID: -876546973899608171, guid: 70bd3679f52c0a84e9d2f8330d4ff0bb, type: 3}
 --- !u!4 &596048552
 Transform:
   m_ObjectHideFlags: 0
@@ -70808,6 +70809,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 4287831135530274517}
     m_Modifications:
+    - target: {fileID: 1270729296808481785, guid: 1e46a2fc89b2c2e4189ca786f1c715e3, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5145339046039788890, guid: 1e46a2fc89b2c2e4189ca786f1c715e3, type: 3}
       propertyPath: m_LocalScale.x
       value: 47.682404
@@ -78933,7 +78938,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1736263757
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -90139,6 +90144,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5145339046039788890, guid: 1e46a2fc89b2c2e4189ca786f1c715e3, type: 3}
   m_PrefabInstance: {fileID: 1551031351}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1941162599 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1270729296808481785, guid: 1e46a2fc89b2c2e4189ca786f1c715e3, type: 3}
+  m_PrefabInstance: {fileID: 1551031351}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efad5e81a636fb1449c320725985906e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GasZoneTrigger
 --- !u!1 &1942403636
 GameObject:
   m_ObjectHideFlags: 0
@@ -96573,7 +96589,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2092335494}
-  - component: {fileID: 2092335493}
   m_Layer: 0
   m_Name: TrocarTempo
   m_TagString: Untagged
@@ -96581,18 +96596,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &2092335493
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2092335492}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6414e8d53635407498c29b3a399cbce3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TrocarTempo
 --- !u!4 &2092335494
 Transform:
   m_ObjectHideFlags: 0

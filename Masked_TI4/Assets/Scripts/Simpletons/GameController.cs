@@ -6,7 +6,7 @@ public class GameController : MonoBehaviour
     public static GameController instance;
     public GameObject Player;
     public UniversalRendererData data;
-    public Material Correr;
+    //public Material Correr;
 
     private void Awake()
     {
