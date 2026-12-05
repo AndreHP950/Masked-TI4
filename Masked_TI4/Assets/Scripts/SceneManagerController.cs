@@ -4,6 +4,8 @@ using UnityEngine.SceneManagement;
 public class SceneManagerController : MonoBehaviour
 {
     public static SceneManagerController instance;
+
+    public GameObject[] checkpoints;
     private void Awake()
     {
 
@@ -28,12 +30,20 @@ public class SceneManagerController : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.Alpha1))
         {
-            //LoadSceneByIndex(1);
+            PlayerRespawn.instance.SetCheckpoint(checkpoints[0].transform);
+            PlayerRespawn.instance.Respawn();
         }
 
         if (Input.GetKeyDown(KeyCode.Alpha2))
         {
-            //LoadSceneByIndex(2);
+            PlayerRespawn.instance.SetCheckpoint(checkpoints[1].transform);
+            PlayerRespawn.instance.Respawn();
+        }
+
+        if (Input.GetKeyDown(KeyCode.Alpha3))
+        {
+            PlayerRespawn.instance.SetCheckpoint(checkpoints[2].transform);
+            PlayerRespawn.instance.Respawn();
         }
     }
 
