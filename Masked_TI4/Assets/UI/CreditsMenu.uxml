@@ -20,6 +20,10 @@
                     <ui:VisualElement class="credits-section">
                         <ui:Label text="ORIENTAÇÃO" class="setting-label"/>
                         <ui:Label text="Luis Felipe Matsya de Aruanda Ramos Garrocho" class="credits-name"/>
+                        <ui:Label text="CRÉDITOS" class="setting-label"/>
+                        <ui:Label text="Skybox: Avionx(Skybox Series Free)" class="credits-name"/>
+                        <ui:Label text="Jump track: pekena_larva" class="credits-name"/>
+                        <ui:Label text="Sons: Daniel Freitas(Passos, Motor)" class="credits-name"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="credits-section">
                         <ui:Label text="INSTITUIÇÃO" class="setting-label"/>
