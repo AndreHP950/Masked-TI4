@@ -72,4 +72,5 @@ MonoBehaviour:
   _optionsScreenUxml: {fileID: 9197481963319205126, guid: 215a9005cd7c20f4fa7f82efe2f0d1a5, type: 3}
   _settingsScreenUxml: {fileID: 9197481963319205126, guid: 01ce6fbcb82660144aac34f584883645, type: 3}
   _creditsScreenUxml: {fileID: 9197481963319205126, guid: 638331c753696774792605933bfb6da8, type: 3}
-  _gameplaySceneName: GamePlayScene
+  _gameplaySceneName: TutorialTest 1
+  _audioMixer: {fileID: 24100000, guid: cac4b9237d81bd64987425ae7114507e, type: 2}

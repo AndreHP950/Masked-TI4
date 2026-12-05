@@ -71,3 +71,4 @@ MonoBehaviour:
   _pauseMenuUxml: {fileID: 9197481963319205126, guid: 69ca2404e338f2d44b7a5f176949000c, type: 3}
   _settingsScreenUxml: {fileID: 9197481963319205126, guid: 01ce6fbcb82660144aac34f584883645, type: 3}
   _mainMenuSceneName: MainMenuScene
+  _audioMixer: {fileID: 24100000, guid: cac4b9237d81bd64987425ae7114507e, type: 2}

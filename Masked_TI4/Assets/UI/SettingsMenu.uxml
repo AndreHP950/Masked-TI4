@@ -14,6 +14,16 @@
                     <ui:Slider name="volume-slider" low-value="0" high-value="1" value="0.8" class="custom-slider" />
                 </ui:VisualElement>
 
+                <ui:VisualElement name="setting-row" class="setting-row">
+                    <ui:Label text="Musica" class="setting-label" />
+                    <ui:Slider name="music-slider" low-value="0" high-value="1" value="0.8" class="custom-slider" />
+                </ui:VisualElement>
+
+                <ui:VisualElement name="setting-row" class="setting-row">
+                    <ui:Label text="Efeitos" class="setting-label" />
+                    <ui:Slider name="sfx-slider" low-value="0" high-value="1" value="0.8" class="custom-slider" />
+                </ui:VisualElement>
+
                 <!-- Botão Voltar -->
                 <ui:Button text="VOLTAR" name="btn-back" class="menu-btn back-btn" />
 

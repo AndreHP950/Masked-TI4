@@ -1499,10 +1499,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: MenuUXML
       objectReference: {fileID: 0}
-    - target: {fileID: 8462459733843087207, guid: ff6233d36750a9e46b78654e7cac22f6, type: 3}
-      propertyPath: _gameplaySceneName
-      value: TutorialTest 1
-      objectReference: {fileID: 0}
     - target: {fileID: 8802289378603639903, guid: ff6233d36750a9e46b78654e7cac22f6, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
