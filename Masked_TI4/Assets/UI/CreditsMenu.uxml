@@ -24,6 +24,7 @@
                         <ui:Label text="Skybox: Avionx(Skybox Series Free)" class="credits-name"/>
                         <ui:Label text="Jump track: pekena_larva" class="credits-name"/>
                         <ui:Label text="Sons: Daniel Freitas(Passos, Motor)" class="credits-name"/>
+                        <ui:Label text="Som: zeroisnotnull (Laser) CC0 Public Domain" class="credits-name"/>
                     </ui:VisualElement>
                     <ui:VisualElement class="credits-section">
                         <ui:Label text="INSTITUIÇÃO" class="setting-label"/>
