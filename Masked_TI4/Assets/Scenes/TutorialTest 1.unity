@@ -1224,6 +1224,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1694393946}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3622329248173765036, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.9243145
@@ -1272,12 +1284,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -2524,6 +2531,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 965272257}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 8.68
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -2584,12 +2603,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: ca737dae233f8e1408b5e5f0d5ee1703, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -2715,6 +2729,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 365359044}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -2775,12 +2801,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: ca737dae233f8e1408b5e5f0d5ee1703, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -5385,6 +5406,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 965272257}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 8.68
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -5445,12 +5478,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: ca737dae233f8e1408b5e5f0d5ee1703, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -5553,6 +5581,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1984762276}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 5.45
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -5609,12 +5649,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -7509,6 +7544,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1694393946}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3622329248173765036, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.9243145
@@ -7557,12 +7604,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (3)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -7847,6 +7889,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 397482555}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Volume
+      value: 0.399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 5.73
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -7903,12 +7961,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -8176,6 +8229,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1869688321}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 5.66
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: rolloffMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: spreadCustomCurve.m_Curve.Array.data[0].value
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -8232,12 +8305,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -8831,6 +8899,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1511603606}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -8887,12 +8967,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -10761,6 +10836,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2087091908}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.56
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -10821,12 +10908,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: ca737dae233f8e1408b5e5f0d5ee1703, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -11142,6 +11224,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 443746867}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3622329248173765036, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.9243145
@@ -11194,12 +11288,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 25ac0b4a8febde046bd0876cab53868b, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -14035,6 +14124,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1984762276}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 5.45
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -14091,12 +14192,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -15369,6 +15465,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1296192546}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 3.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -15425,12 +15533,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (3)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -15626,6 +15729,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1296192546}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 3.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -15682,12 +15797,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -16256,6 +16366,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 397482555}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Volume
+      value: 0.399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 5.73
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -16312,12 +16438,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -18078,6 +18199,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1296192546}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 3.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -18134,12 +18267,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -18157,6 +18285,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2087091908}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.56
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -18217,12 +18357,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: ca737dae233f8e1408b5e5f0d5ee1703, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -20177,6 +20312,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1579703909}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 4.98
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3622329248173765036, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.9243145
@@ -20225,12 +20372,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (2)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -20656,6 +20798,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1511603606}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -20712,12 +20866,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -24210,6 +24359,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 397482555}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Volume
+      value: 0.399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 5.73
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -24266,12 +24431,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -25392,6 +25552,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1511603606}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -25448,12 +25620,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (2)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -27912,6 +28079,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1984762276}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 5.45
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -27968,12 +28147,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -27991,6 +28165,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 365359044}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -28051,12 +28237,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: ca737dae233f8e1408b5e5f0d5ee1703, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -30159,6 +30340,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1511603606}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -30215,12 +30408,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -31122,6 +31310,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1984762276}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 5.45
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -31178,12 +31378,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (3)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -32826,6 +33021,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 965272257}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 8.68
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -32886,12 +33093,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: ca737dae233f8e1408b5e5f0d5ee1703, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -32958,6 +33160,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1984762276}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 5.45
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -33014,12 +33228,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (2)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -33130,6 +33339,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1694393946}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3622329248173765036, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.9243145
@@ -33178,12 +33399,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -34672,6 +34888,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1511603606}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -34728,12 +34956,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -36035,6 +36258,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 965272257}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 8.68
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -36095,12 +36330,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: ca737dae233f8e1408b5e5f0d5ee1703, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -37449,6 +37679,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 443746867}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3622329248173765036, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.9243145
@@ -37501,12 +37743,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 25ac0b4a8febde046bd0876cab53868b, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -37770,6 +38007,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1869688321}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 5.66
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: rolloffMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: spreadCustomCurve.m_Curve.Array.data[0].value
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -37826,12 +38083,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -38177,6 +38429,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1694393946}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3622329248173765036, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.9243145
@@ -38225,12 +38489,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -39380,6 +39639,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2087091908}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.56
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -39440,12 +39711,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: ca737dae233f8e1408b5e5f0d5ee1703, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -45656,6 +45922,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1869688321}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 5.66
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: rolloffMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: spreadCustomCurve.m_Curve.Array.data[0].value
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -45712,12 +45998,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -46568,6 +46849,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1579703909}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 4.98
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3622329248173765036, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.9243145
@@ -46616,12 +46909,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (3)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -47961,6 +48249,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 365359044}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -48021,12 +48321,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: ca737dae233f8e1408b5e5f0d5ee1703, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -48332,6 +48627,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 443746867}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3622329248173765036, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.9243145
@@ -48384,12 +48691,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 25ac0b4a8febde046bd0876cab53868b, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -48572,6 +48874,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 397482555}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Volume
+      value: 0.399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 5.73
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -48628,12 +48946,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -48928,6 +49241,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1869688321}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 5.66
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: rolloffMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: spreadCustomCurve.m_Curve.Array.data[0].value
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -48984,12 +49317,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (2)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -51918,6 +52246,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 965272257}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 8.68
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -51978,12 +52318,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: ca737dae233f8e1408b5e5f0d5ee1703, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -53808,6 +54143,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2087091908}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.56
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -53868,12 +54215,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: ca737dae233f8e1408b5e5f0d5ee1703, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -55381,6 +55723,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 365359044}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -55441,12 +55795,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: ca737dae233f8e1408b5e5f0d5ee1703, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -57560,6 +57909,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1511603606}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -57616,12 +57977,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (3)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -58022,6 +58378,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1579703909}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 4.98
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3622329248173765036, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.9243145
@@ -58070,12 +58438,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -59243,6 +59606,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1694393946}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3622329248173765036, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.9243145
@@ -59291,12 +59666,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -60697,6 +61067,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1296192546}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 3.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -60753,12 +61135,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (2)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -66189,6 +66566,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 365359044}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -66249,12 +66638,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: ca737dae233f8e1408b5e5f0d5ee1703, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -67570,6 +67954,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 965272257}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 8.68
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -67630,12 +68026,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: ca737dae233f8e1408b5e5f0d5ee1703, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -68757,6 +69148,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1869688321}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 5.66
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: rolloffMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: spreadCustomCurve.m_Curve.Array.data[0].value
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -68813,12 +69224,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (3)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -69019,6 +69425,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 397482555}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Volume
+      value: 0.399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 5.73
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -69075,12 +69497,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (2)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -69586,6 +70003,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1869688321}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 5.66
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: rolloffMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: spreadCustomCurve.m_Curve.Array.data[0].value
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -69642,12 +70079,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -69930,6 +70362,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 443746867}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3622329248173765036, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.9243145
@@ -69982,12 +70426,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 25ac0b4a8febde046bd0876cab53868b, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -71340,6 +71779,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2087091908}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.56
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -71400,12 +71851,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: ca737dae233f8e1408b5e5f0d5ee1703, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -71680,6 +72126,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1579703909}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 4.98
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3622329248173765036, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.9243145
@@ -71728,12 +72186,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -71766,6 +72219,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 443746867}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3622329248173765036, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.9243145
@@ -71818,12 +72283,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 25ac0b4a8febde046bd0876cab53868b, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -71999,6 +72459,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2087091908}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.56
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -72059,12 +72531,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: ca737dae233f8e1408b5e5f0d5ee1703, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -75686,6 +76153,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1296192546}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 3.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -75742,12 +76221,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -75765,6 +76239,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 397482555}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Volume
+      value: 0.399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 5.73
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -75821,12 +76311,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (3)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -76115,6 +76600,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 443746867}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3622329248173765036, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.9243145
@@ -76167,12 +76664,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 25ac0b4a8febde046bd0876cab53868b, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -76329,6 +76821,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1694393946}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3622329248173765036, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.9243145
@@ -76377,12 +76881,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (2)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -76524,6 +77023,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1579703909}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 4.98
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3622329248173765036, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.9243145
@@ -76572,12 +77083,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -77362,6 +77868,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1296192546}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 3.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -77418,12 +77936,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -78674,6 +79187,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1579703909}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 4.98
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3622329248173765036, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.9243145
@@ -78722,12 +79247,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -81223,6 +81743,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1984762276}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 5.45
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -81279,12 +81811,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: Laser.fbx_Collection (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -82498,6 +83025,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 365359044}
     m_Modifications:
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ce583da6b0be71419e4df6b97d33f42, type: 3}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: MinDistance
+      value: 6.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2278275830703945070, guid: 907c88dc210dc6543883e91048523488, type: 3}
       propertyPath: m_Controller
       value: 
@@ -82558,12 +83097,7 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: ca737dae233f8e1408b5e5f0d5ee1703, type: 2}
-    - target: {fileID: 8986496853931307663, guid: 907c88dc210dc6543883e91048523488, type: 3}
-      propertyPath: SoundEffect
-      value: 
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 1390757334768798483, guid: 907c88dc210dc6543883e91048523488, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
