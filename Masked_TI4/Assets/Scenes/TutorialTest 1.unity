@@ -31810,6 +31810,54 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: cff75e4149b67dd4695567f1ef34e091, type: 3}
+--- !u!1 &886279372
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 886279374}
+  - component: {fileID: 886279373}
+  m_Layer: 0
+  m_Name: Cheats
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &886279373
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 886279372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02b00ee73f5c05343b0d3f87f3d0e3af, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Cheats
+  checkpoints:
+  - {fileID: 1452612204}
+  - {fileID: 2098820879}
+  - {fileID: 1080722859}
+--- !u!4 &886279374
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 886279372}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 27.39727, y: -23.1702, z: -303.82672}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!43 &891806279
 Mesh:
   m_ObjectHideFlags: 0
@@ -78572,6 +78620,7 @@ MonoBehaviour:
   Direction: 3
   pushSpeed: -4
   onlyWhenGrounded: 1
+  isDead: 0
 --- !u!65 &2049077898
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -135735,6 +135784,7 @@ MonoBehaviour:
   Direction: 3
   pushSpeed: -4
   onlyWhenGrounded: 1
+  isDead: 0
 --- !u!1001 &3590340091323277633
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -186100,6 +186150,7 @@ MonoBehaviour:
   Direction: 3
   pushSpeed: 4
   onlyWhenGrounded: 1
+  isDead: 0
 --- !u!33 &6524250712978930090
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -237082,3 +237133,4 @@ SceneRoots:
   - {fileID: 591718399}
   - {fileID: 574528348}
   - {fileID: 6678263}
+  - {fileID: 886279374}
