@@ -6,15 +6,15 @@
             <ui:VisualElement name="credits-columns" class="credits-columns">
                 <ui:VisualElement name="credits-column-left" class="credits-column">
                     <ui:Label text="DESENVOLVIMENTO" class="setting-label"/>
-                    <ui:Label text="André Parreiras" class="credits-name"/>
-                    <ui:Label text="Daniel Freitas" class="credits-name"/>
-                    <ui:Label text="Gabriel Ramos" class="credits-name"/>
-                    <ui:Label text="João Pedro Crispi" class="credits-name"/>
-                    <ui:Label text="Lucas Bozzi" class="credits-name"/>
-                    <ui:Label text="Lucas de Lima" class="credits-name"/>
-                    <ui:Label text="Matheus Alvarenga" class="credits-name"/>
-                    <ui:Label text="Pedro Cerceau" class="credits-name"/>
-                    <ui:Label text="Thiago Gedeon" class="credits-name"/>
+                    <ui:Label text="André Parreiras (Level Designer)" class="credits-name"/>
+                    <ui:Label text="Daniel Freitas (UI Designer)" class="credits-name"/>
+                    <ui:Label text="Gabriel Ramos (Modelador)" class="credits-name"/>
+                    <ui:Label text="João Pedro Crispi (Programador)" class="credits-name"/>
+                    <ui:Label text="Lucas Bozzi (Level Designer)" class="credits-name"/>
+                    <ui:Label text="Lucas de Lima (Programador)" class="credits-name"/>
+                    <ui:Label text="Matheus Alvarenga (Modelador)" class="credits-name"/>
+                    <ui:Label text="Pedro Cerceau (Programador)" class="credits-name"/>
+                    <ui:Label text="Thiago Gedeon (Modelador)" class="credits-name"/>
                 </ui:VisualElement>
                 <ui:VisualElement name="credits-column-right" class="credits-column">
                     <ui:VisualElement class="credits-section">
