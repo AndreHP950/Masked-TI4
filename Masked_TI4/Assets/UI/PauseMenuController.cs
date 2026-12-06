@@ -77,6 +77,7 @@ public class PauseMenuController : MonoBehaviour
     {
         if (_isTransitioning) return;
         GameController.instance.TravarCursor();
+
         StartCoroutine(ResumeRoutine());
     }
 
@@ -108,44 +109,63 @@ public class PauseMenuController : MonoBehaviour
 
         // Volume Geral (Master)
         var slider = root.Q<Slider>("volume-slider");
+
         if (slider != null)
         {
             slider.value = AudioListener.volume;
+
             slider.RegisterValueChangedCallback(evt =>
             {
                 AudioListener.volume = evt.newValue;
+
+                PlayerPrefs.SetFloat("Master", evt.newValue);
+                PlayerPrefs.Save();
             });
         }
 
         // Volume da Música (AudioMixer)
         var music_slider = root.Q<Slider>("music-slider");
+
         if (music_slider != null && _audioMixer != null)
         {
-            if (_audioMixer.GetFloat("Music", out float musicDb))
-            {
-                music_slider.value = Mathf.InverseLerp(-40f, 0f, musicDb);
-            }
+            float savedMusic = PlayerPrefs.GetFloat("Music", 0.7f);
+
+            music_slider.value = savedMusic;
+
+            _audioMixer.SetFloat("Music",
+                Mathf.Log10(Mathf.Max(savedMusic, 0.0001f)) * 20f);
 
             music_slider.RegisterValueChangedCallback(evt =>
             {
                 float value = Mathf.Clamp(evt.newValue, 0.0001f, 1f);
+
                 _audioMixer.SetFloat("Music", Mathf.Log10(value) * 20f);
+
+                PlayerPrefs.SetFloat("Music", value);
+                PlayerPrefs.Save();
             });
         }
 
-        // Volume dos Efeitos Sonoros / SFX (AudioMixer)
+        // Volume dos Efeitos Sonoros (SFX)
         var sfx_slider = root.Q<Slider>("sfx-slider");
+
         if (sfx_slider != null && _audioMixer != null)
         {
-            if (_audioMixer.GetFloat("SFX", out float sfxDb))
-            {
-                sfx_slider.value = Mathf.InverseLerp(-40f, 0f, sfxDb);
-            }
+            float savedSFX = PlayerPrefs.GetFloat("SFX", 0.7f);
+
+            sfx_slider.value = savedSFX;
+
+            _audioMixer.SetFloat("SFX",
+                Mathf.Log10(Mathf.Max(savedSFX, 0.0001f)) * 20f);
 
             sfx_slider.RegisterValueChangedCallback(evt =>
             {
                 float value = Mathf.Clamp(evt.newValue, 0.0001f, 1f);
+
                 _audioMixer.SetFloat("SFX", Mathf.Log10(value) * 20f);
+
+                PlayerPrefs.SetFloat("SFX", value);
+                PlayerPrefs.Save();
             });
         }
 
