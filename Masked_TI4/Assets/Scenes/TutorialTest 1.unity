@@ -131932,7 +131932,6 @@ GameObject:
   m_Component:
   - component: {fileID: 4654213124634624001}
   - component: {fileID: 3141654862483212244}
-  - component: {fileID: 4715610029040693295}
   m_Layer: 0
   m_Name: ElevatorDoor
   m_TagString: Untagged
@@ -151466,15 +151465,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2275890862835171620, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.11414999
+      value: 0.114149906
       objectReference: {fileID: 0}
     - target: {fileID: 2275890862835171620, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.000000010951802
+      value: 0.000000063002794
       objectReference: {fileID: 0}
     - target: {fileID: 2275890862835171620, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.0000000012763407
+      value: -0.0000000072390813
       objectReference: {fileID: 0}
     - target: {fileID: 2829852801937442633, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
       propertyPath: m_Name
@@ -151502,15 +151501,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6267295965763521096, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.114149995
+      value: 0.114149906
       objectReference: {fileID: 0}
     - target: {fileID: 6267295965763521096, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.0000000109497105
+      value: 0.00000006300279
       objectReference: {fileID: 0}
     - target: {fileID: 6267295965763521096, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.0000000012581333
+      value: -0.0000000072390804
       objectReference: {fileID: 0}
     - target: {fileID: 6960681085549827708, guid: f2a5fae456096a94b859d98978f54d02, type: 3}
       propertyPath: Target.TrackingTarget
@@ -154070,13 +154069,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3192817142715084906}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+  m_LocalRotation: {x: -0.56888825, y: 0.41995978, z: 0.41995966, w: 0.5688882}
   m_LocalPosition: {x: -0, y: 0, z: 0}
   m_LocalScale: {x: 100, y: 100, z: 100}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2753062308150422556}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: -89.972, y: 0, z: 72.87}
 --- !u!33 &4655187892224912875
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -154995,28 +154994,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &4715610029040693295
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3192817142715084906}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 0}
 --- !u!65 &4715637532177294142
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -190226,6 +190203,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6837834830716680989}
+  - component: {fileID: 6837834830716680990}
   m_Layer: 0
   m_Name: Door
   m_TagString: Untagged
@@ -193690,6 +193668,27 @@ Transform:
   - {fileID: 1978958000327316206}
   m_Father: {fileID: 8792207354407959464}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &6837834830716680990
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6623093136605634294}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.025403857, y: 0.034652185, z: 0.0019160125}
+  m_Center: {x: 0.0039235195, y: 0.009490276, z: 0.009637932}
 --- !u!33 &6840273457980110688
 MeshFilter:
   m_ObjectHideFlags: 10
@@ -216357,6 +216356,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 9119411060517689186}
+  - component: {fileID: 9119411060517689187}
   m_Layer: 0
   m_Name: Door
   m_TagString: Untagged
@@ -236866,6 +236866,27 @@ Transform:
   - {fileID: 4765502316504921956}
   m_Father: {fileID: 6793502602055039470}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &9119411060517689187
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7795478352487645324}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.025403857, y: 0.034652185, z: 0.0019160125}
+  m_Center: {x: 0.0039235195, y: 0.009490276, z: 0.009637932}
 --- !u!33 &9119566721678741561
 MeshFilter:
   m_ObjectHideFlags: 10
