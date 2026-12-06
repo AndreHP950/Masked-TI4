@@ -47,6 +47,12 @@ public class GameOverController : MonoBehaviour
         if (PlayerRespawn.instance != null)
         {
             PlayerRespawn.instance.Respawn();
+            RollerTrap[] traps = FindObjectsByType<RollerTrap>(FindObjectsSortMode.None);
+
+            foreach (RollerTrap trap in traps)
+            {
+                trap.TargetReviveu();
+            }
         }
 
         _uiDocument.enabled = false;

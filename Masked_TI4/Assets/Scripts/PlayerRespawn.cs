@@ -60,11 +60,13 @@ public class PlayerRespawn : MonoBehaviour
 
         if (cc != null)
             cc.enabled = true;
+
     }
 
     public void RespawnPlayer()
     {
         DissolveController.instance.Dissolve();
+        
         gameover = true;
     }
 

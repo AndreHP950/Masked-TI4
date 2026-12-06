@@ -276,6 +276,12 @@ public class TestePlayerCC : MonoBehaviour
         if (other.gameObject.tag == "Laser")
         {
             PlayerRespawn.instance.RespawnPlayer();
+            RollerTrap[] traps = FindObjectsByType<RollerTrap>(FindObjectsSortMode.None);
+
+            foreach (RollerTrap trap in traps)
+            {
+                trap.TargetMorreu();
+            }
         }
     }
 
